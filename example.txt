@@ -1,0 +1,2 @@
+spring application name=entry
+port number=8080
